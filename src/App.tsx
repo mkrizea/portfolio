@@ -2,12 +2,14 @@ import { useEffect, useRef } from "react";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import About from "./components/About";
+import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import NotFound from "./components/NotFound";
 
 const titles: Record<string, string> = {
   "/": "Maria Krizea — Front-End Developer",
+  "/experience": "Experience — Maria Krizea",
   "/projects": "Projects — Maria Krizea",
   "/contact": "Contact — Maria Krizea",
 };
@@ -43,10 +45,11 @@ function Shell() {
         id="content"
         ref={mainRef}
         tabIndex={-1}
-        className="mx-auto w-full max-w-3xl scroll-mt-16 px-5 py-12 outline-none md:py-16"
+        className="mx-auto w-full max-w-4xl scroll-mt-16 px-5 py-12 outline-none md:py-16"
       >
         <Routes>
           <Route path="/" element={<About />} />
+          <Route path="/experience" element={<Experience />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />

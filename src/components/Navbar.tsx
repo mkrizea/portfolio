@@ -1,9 +1,10 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
-import { CodeXml, House, Mail, Menu, X } from "lucide-react";
+import { Briefcase, CodeXml, Mail, Menu, User, X } from "lucide-react";
 
 const links = [
-  { to: "/", label: "Home", icon: House, end: true },
+  { to: "/", label: "About me", icon: User, end: true },
+  { to: "/experience", label: "Experience", icon: Briefcase, end: false },
   { to: "/projects", label: "Projects", icon: CodeXml, end: false },
   { to: "/contact", label: "Contact", icon: Mail, end: false },
 ];
@@ -61,7 +62,7 @@ function Navbar() {
       ref={headerRef}
       className="sticky top-0 z-50 border-b border-gray-200 bg-white/95 backdrop-blur"
     >
-      <div className="mx-auto flex h-16 max-w-3xl items-center justify-between px-4">
+      <div className="mx-auto flex h-16 max-w-4xl items-center justify-between gap-4 px-4">
         <NavLink
           to="/"
           end

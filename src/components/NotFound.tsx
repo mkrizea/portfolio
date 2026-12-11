@@ -13,7 +13,7 @@ function NotFound() {
         to="/"
         className="mt-6 inline-flex min-h-11 items-center justify-center rounded-lg bg-gray-900 px-4 text-sm font-medium text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
       >
-        Back home
+        About me
       </Link>
     </section>
   );
